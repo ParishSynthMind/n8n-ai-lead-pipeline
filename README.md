@@ -4,6 +4,8 @@ A production-style n8n workflow for inbound leads. A web form posts to a webhook
 
 **Added 3 November 2026:** a second lead source and two more destinations. Leads from **Facebook / Instagram Lead Ads** forms arrive by Meta webhook (handshake and signature checked), are fetched from the Graph API and fed into the same validation and Claude rating. Every rated lead can also be written to **Zoho CRM** (a Lead, created or updated by email, with the AI rating in custom fields) and to a **Notion** database (one row per lead, updated rather than duplicated). See [Facebook Lead Ads, Zoho CRM and Notion](#facebook-lead-ads-zoho-crm-and-notion).
 
+**Status:** HubSpot, Google Sheets, Slack, Gmail, Zoho CRM and Notion were tested live (1 and 3 November 2026). The Facebook / Instagram Lead Ads intake was tested with signed test webhooks and a local stand-in for Meta's Graph API; Meta has not sent a real lead to it.
+
 ![Cloud execution of a Hot lead: every node green, from webhook through Claude to HubSpot, Sheets, Slack and Gmail](media/cloud-execution.png)
 
 *A real run on n8n Cloud: the lead is validated, de-duplicated, rated Hot by Claude, upserted to HubSpot, logged to Google Sheets, posted to Slack and sent a welcome email. Screenshots of each destination are under [Tested live](#tested-live).*
