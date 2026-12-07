@@ -10,6 +10,10 @@ A production-style n8n workflow for inbound leads. A web form posts to a webhook
 
 *A real run on n8n Cloud: the lead is validated, de-duplicated, rated Hot by Claude, upserted to HubSpot, logged to Google Sheets, posted to Slack and sent a welcome email. Screenshots of each destination are under [Tested live](#tested-live).*
 
+## Watch it work
+
+[Watch the demo (MP4, opens in GitHub's player)](docs/media/n8n-ai-lead-pipeline-demo.mp4): a lead arrives, is checked and rated Hot, Warm or Cold by AI, and lands in the CRM, Slack and email; a duplicate and a bad lead are caught. Test leads only; Meta itself has not sent a real lead yet.
+
 ## How it works
 
 ```mermaid
