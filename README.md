@@ -1,5 +1,7 @@
 # n8n AI Lead Pipeline
 
+![n8n AI Lead Pipeline: webhook, check, de-dupe, AI rating, CRM and Slack](media/preview.png)
+
 A production-style n8n workflow for inbound leads. A web form posts to a webhook, the lead is validated and de-duplicated, Claude rates it Hot, Warm or Cold with a one-line reason, and then the contact is upserted in HubSpot, logged to a Google Sheet, a Slack alert goes out for Hot leads, and the lead gets a welcome email. A separate error workflow emails the team if any step fails.
 
 **Added 3 November 2026:** a second lead source and two more destinations. Leads from **Facebook / Instagram Lead Ads** forms arrive by Meta webhook (handshake and signature checked), are fetched from the Graph API and fed into the same validation and Claude rating. Every rated lead can also be written to **Zoho CRM** (a Lead, created or updated by email, with the AI rating in custom fields) and to a **Notion** database (one row per lead, updated rather than duplicated). See [Facebook Lead Ads, Zoho CRM and Notion](#facebook-lead-ads-zoho-crm-and-notion).
